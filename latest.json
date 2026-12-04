@@ -1,12 +1,16 @@
 {
-  "version": "2.1.0",
-  "notes": "### Nouveautés\n- Même apparence que Laurzya Mail (fond bleu, ruban d'outils en couleur, nouveau logo)\n- Mises à jour directement dans l'application",
+  "version": "2.2.0",
+  "notes": "### Nouveautés\n- Laurzya Capture parle français, anglais et espagnol (boutons FR / EN / ES en haut à droite)\n- Palette de 5 couleurs pour le surligneur",
+  "notes_i18n": {
+    "en": "### What’s new\n- Laurzya Capture now speaks French, English and Spanish (FR / EN / ES buttons at the top right)\n- 5-color palette for the highlighter",
+    "es": "### Novedades\n- Laurzya Capture habla francés, inglés y español (botones FR / EN / ES arriba a la derecha)\n- Paleta de 5 colores para el resaltador"
+  },
   "deb": {
-    "file": "2.1.0/laurzya-capture_2.1.0_amd64.deb",
-    "sha256": "465abf0934d7615e32ed6d95dd86e6c2c4d06c24d8465904910d942fc5e0acec"
+    "file": "2.2.0/laurzya-capture_2.2.0_amd64.deb",
+    "sha256": "b43bce532281456d73aefd09e17211df82169d7aa02508cc1303102c448548c4"
   },
   "rpm": {
-    "file": "2.1.0/laurzya-capture-2.1.0-1.x86_64.rpm",
-    "sha256": "3cd898aa6c6b2f51c16b569c21bdd4167e40bb7a5e21a2bb0ac52871f83075d2"
+    "file": "2.2.0/laurzya-capture-2.2.0-1.x86_64.rpm",
+    "sha256": "362289c99678c426d08f8dbecedae97dcf0300cf7f1958644f979fe4b4962681"
   }
 }

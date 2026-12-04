@@ -2,7 +2,7 @@
 
 Outil de capture d'écran simple, façon Snipping Tool, pour Linux. Gratuit. Gamme [Laurzya](https://laurzya.com).
 
-Dernière version : **2.1.0**
+Dernière version : **2.2.0**
 
 ## Debian / Ubuntu
 
