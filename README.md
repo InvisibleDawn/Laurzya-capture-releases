@@ -1,0 +1,22 @@
+# Laurzya Capture — téléchargements
+
+Outil de capture d'écran simple, façon Snipping Tool, pour Linux. Gratuit. Gamme [Laurzya](https://laurzya.com).
+
+Dernière version : **2.0.0**
+
+## Debian / Ubuntu
+
+```
+wget https://github.com/InvisibleDawn/Laurzya-capture-releases/raw/main/laurzya-capture_latest_amd64.deb
+sudo apt install ./laurzya-capture_latest_amd64.deb
+```
+
+## Fedora
+
+```
+wget https://github.com/InvisibleDawn/Laurzya-capture-releases/raw/main/laurzya-capture-latest.x86_64.rpm
+sudo dnf install ./laurzya-capture-latest.x86_64.rpm
+```
+
+Les versions précédentes sont rangées dans un dossier à leur numéro (ex. `2.0.0/`).
+Raccourci : Maj+Super+S (ajouté à la prochaine connexion).
