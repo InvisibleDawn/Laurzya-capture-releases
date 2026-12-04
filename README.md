@@ -2,7 +2,7 @@
 
 Outil de capture d'écran simple, façon Snipping Tool, pour Linux. Gratuit. Gamme [Laurzya](https://laurzya.com).
 
-Dernière version : **2.0.0**
+Dernière version : **2.1.0**
 
 ## Debian / Ubuntu
 
@@ -19,4 +19,4 @@ sudo dnf install ./laurzya-capture-latest.x86_64.rpm
 ```
 
 Les versions précédentes sont rangées dans un dossier à leur numéro (ex. `2.0.0/`).
-Raccourci : Maj+Super+S (ajouté à la prochaine connexion).
+Raccourci : Maj+Super+S (ajouté à la prochaine connexion). Les mises à jour suivantes se font depuis l’application (bouton vert en haut à droite).
