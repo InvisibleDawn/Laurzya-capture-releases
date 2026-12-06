@@ -1,10 +1,10 @@
 {
-  "version": "2.2.3",
-  "notes": "### Nouveautés\n- Nouveau bouton Contact : ouvre ta messagerie sur un message pour contact@laurzya.com.",
-  "notes_en": "### What’s new\n- New Contact button: opens your mail app on a new message to contact@laurzya.com.",
-  "notes_es": "### Novedades\n- Nuevo botón Contacto: abre tu correo con un mensaje nuevo para contact@laurzya.com.",
+  "version": "2.3.0",
+  "notes": "### Nouveautés\n- Enregistrement vidéo de l'écran, comme l'Outil Capture de Windows : choisis « Vidéo », un mode (rectangle, fenêtre, plein écran) et trace le cadre. La vidéo MP4 est rangée dans Vidéos/Laurzya Capture. Maj+Super+S arrête l'enregistrement.\n- Nécessite ffmpeg (installé automatiquement) et une session X11 (Xorg).\n- Première version pour Windows 11.",
+  "notes_en": "### What’s new\n- Screen video recording, like the Windows Snipping Tool: choose “Video”, a mode (rectangle, window, full screen) and draw the frame. The MP4 is saved in Videos/Laurzya Capture. Shift+Super+S stops the recording.\n- Needs ffmpeg (installed automatically) and an X11 (Xorg) session.\n- First version for Windows 11.",
+  "notes_es": "### Novedades\n- Grabación de vídeo de la pantalla, como la Herramienta Recortes de Windows: elige «Vídeo», un modo (rectángulo, ventana, pantalla completa) y dibuja el marco. El MP4 se guarda en Vídeos/Laurzya Capture. Mayús+Super+S detiene la grabación.\n- Requiere ffmpeg (se instala automáticamente) y una sesión X11 (Xorg).\n- Primera versión para Windows 11.",
   "deb": {
-    "file": "2.2.3/laurzya-capture_2.2.3_amd64.deb",
-    "sha256": "2817b43f1eb558a186ad8fe57e90cf04838ea9f48a6ed74cbcb873c80cb5a6f6"
+    "file": "2.3.0/laurzya-capture_2.3.0_amd64.deb",
+    "sha256": "0a4cfbdb4358943efe8092e633d87a158ba2c91146ab25bc30b4f6e20195d3b1"
   }
 }
