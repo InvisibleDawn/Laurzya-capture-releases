@@ -1,12 +1,12 @@
 {
-  "version": "2.2.2",
-  "notes": "### Nouveautés\n- Nouveau logo et nouvelle icône : le même manchot Tux que Laurzya PDF, avec l'objet de l'application. Aucun changement de fonction.",
+  "version": "2.3.0",
+  "notes": "### Nouveautés\n- Enregistrement vidéo de l'écran, comme l'Outil Capture de Windows : choisis « Vidéo », un mode (rectangle, fenêtre, plein écran) et trace le cadre. La vidéo MP4 est rangée dans Vidéos/Laurzya Capture. Maj+Super+S arrête l'enregistrement.\n- Nécessite ffmpeg (installé automatiquement) et une session X11 (Xorg).\n- Première version pour Windows 11.",
   "deb": {
-    "file": "2.2.2/laurzya-capture_2.2.2_amd64.deb",
-    "sha256": "bf7ab657d21a74ea2c70ae5c20d34a79a44e5deeb2f0b125030e09b453939002"
+    "file": "2.3.0/laurzya-capture_2.3.0_amd64.deb",
+    "sha256": "4dcfa0980d06b56b003b8b914a40e87e84613217bdc7e4432b41d2d248f8c73f"
   },
   "notes_i18n": {
-    "en": "### What’s new\n- New logo and icon: the same Tux penguin as Laurzya PDF, with the app’s own object. No functional changes.",
-    "es": "### Novedades\n- Nuevo logotipo e icono: el mismo pingüino Tux que Laurzya PDF, con el objeto propio de la aplicación. Sin cambios de funciones."
+    "en": "### What’s new\n- Screen video recording, like the Windows Snipping Tool: choose “Video”, a mode (rectangle, window, full screen) and draw the frame. The MP4 is saved in Videos/Laurzya Capture. Shift+Super+S stops the recording.\n- Needs ffmpeg (installed automatically) and an X11 (Xorg) session.\n- First version for Windows 11.",
+    "es": "### Novedades\n- Grabación de vídeo de la pantalla, como la Herramienta Recortes de Windows: elige «Vídeo», un modo (rectángulo, ventana, pantalla completa) y dibuja el marco. El MP4 se guarda en Vídeos/Laurzya Capture. Mayús+Super+S detiene la grabación.\n- Requiere ffmpeg (se instala automáticamente) y una sesión X11 (Xorg).\n- Primera versión para Windows 11."
   }
 }

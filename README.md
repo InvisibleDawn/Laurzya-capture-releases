@@ -1,8 +1,8 @@
 # Laurzya Capture — téléchargements
 
-Outil de capture d'écran simple, façon Snipping Tool, pour Linux. Gratuit. Gamme [Laurzya](https://laurzya.com).
+Outil de capture d'écran simple, façon Snipping Tool, pour Linux et Windows 11 (capture d image + vidéo de l écran). Gratuit. Gamme [Laurzya](https://laurzya.com).
 
-Dernière version : **2.2.0**
+Dernière version : **2.3.0**
 
 ## Debian / Ubuntu
 
