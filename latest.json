@@ -1,12 +1,12 @@
 {
-  "version": "2.2.1",
-  "notes": "### Nouveautés\n- Nouveau logo et nouvelle icône : le manchot Tux, dans le style de Laurzya Mail. Aucun changement de fonction.",
+  "version": "2.2.2",
+  "notes": "### Nouveautés\n- Nouveau logo et nouvelle icône : le même manchot Tux que Laurzya PDF, avec l'objet de l'application. Aucun changement de fonction.",
   "deb": {
-    "file": "2.2.1/laurzya-capture_2.2.1_amd64.deb",
-    "sha256": "79a03251a3b6d0cabf464679811006f7fa9adca49257c8bc791a6d5e4ed2513b"
+    "file": "2.2.2/laurzya-capture_2.2.2_amd64.deb",
+    "sha256": "bf7ab657d21a74ea2c70ae5c20d34a79a44e5deeb2f0b125030e09b453939002"
   },
   "notes_i18n": {
-    "en": "### What’s new\n- New logo and icon: Tux the penguin, in the Laurzya Mail style. No functional changes.",
-    "es": "### Novedades\n- Nuevo logotipo e icono: el pingüino Tux, al estilo de Laurzya Mail. Sin cambios de funciones."
+    "en": "### What’s new\n- New logo and icon: the same Tux penguin as Laurzya PDF, with the app’s own object. No functional changes.",
+    "es": "### Novedades\n- Nuevo logotipo e icono: el mismo pingüino Tux que Laurzya PDF, con el objeto propio de la aplicación. Sin cambios de funciones."
   }
 }
