@@ -4,6 +4,11 @@ Outil de capture d'écran simple, façon Snipping Tool, pour Linux et Windows 11
 
 Dernière version : **2.3.0**
 
+## Windows 11 (version à tester)
+
+Télécharge puis lance : [Laurzya-Capture-2.3.0-windows-x64-setup.exe](https://github.com/InvisibleDawn/Laurzya-capture-releases/raw/main/windows/Laurzya-Capture-2.3.0-windows-x64-setup.exe).
+L'installateur n'est pas encore signé : Windows peut afficher « Windows a protégé votre ordinateur » → « Informations complémentaires » → « Exécuter quand même ».
+
 ## Debian / Ubuntu
 
 ```
