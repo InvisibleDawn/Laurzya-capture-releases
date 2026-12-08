@@ -1,14 +1,14 @@
 {
-  "version": "2.3.0",
-  "notes": "### Nouveautés\n- Enregistrement vidéo de l'écran, comme l'Outil Capture de Windows : choisis « Vidéo », un mode (rectangle, fenêtre, plein écran) et trace le cadre. La vidéo MP4 est rangée dans Vidéos/Laurzya Capture. Maj+Super+S arrête l'enregistrement.\n- Nécessite ffmpeg (installé automatiquement) et une session X11 (Xorg).\n- Première version pour Windows 11.",
-  "notes_en": "### What’s new\n- Screen video recording, like the Windows Snipping Tool: choose “Video”, a mode (rectangle, window, full screen) and draw the frame. The MP4 is saved in Videos/Laurzya Capture. Shift+Super+S stops the recording.\n- Needs ffmpeg (installed automatically) and an X11 (Xorg) session.\n- First version for Windows 11.",
-  "notes_es": "### Novedades\n- Grabación de vídeo de la pantalla, como la Herramienta Recortes de Windows: elige «Vídeo», un modo (rectángulo, ventana, pantalla completa) y dibuja el marco. El MP4 se guarda en Vídeos/Laurzya Capture. Mayús+Super+S detiene la grabación.\n- Requiere ffmpeg (se instala automáticamente) y una sesión X11 (Xorg).\n- Primera versión para Windows 11.",
+  "version": "2.3.1",
+  "notes": "### Corrections\n- Vidéo : le grand carré qui restait à l'écran pendant l'enregistrement devient une mini-barre « ● 00:12 ■ – », déplaçable à la souris.\n- Le bouton « – » cache la barre ; Maj+Super+S arrête alors l'enregistrement.",
+  "notes_en": "### Fixes\n- Video: the big square left on screen while recording is now a tiny “● 00:12 ■ –” bar you can drag with the mouse.\n- The “–” button hides the bar; Shift+Super+S then stops the recording.",
+  "notes_es": "### Correcciones\n- Vídeo: el gran cuadro que quedaba en pantalla durante la grabación es ahora una mini-barra «● 00:12 ■ –» que se puede arrastrar con el ratón.\n- El botón «–» oculta la barra; Mayús+Super+S detiene entonces la grabación.",
   "deb": {
-    "file": "2.3.0/laurzya-capture_2.3.0_amd64.deb",
-    "sha256": "0a4cfbdb4358943efe8092e633d87a158ba2c91146ab25bc30b4f6e20195d3b1"
+    "file": "2.3.1/laurzya-capture_2.3.1_amd64.deb",
+    "sha256": "a4e7c6c3503641876b49acdc47d28024ce88db08c86a8272e3654f06ceca71ff"
   },
   "notes_i18n": {
-    "en": "### What’s new\n- Screen video recording, like the Windows Snipping Tool: choose “Video”, a mode (rectangle, window, full screen) and draw the frame. The MP4 is saved in Videos/Laurzya Capture. Shift+Super+S stops the recording.\n- Needs ffmpeg (installed automatically) and an X11 (Xorg) session.\n- First version for Windows 11.",
-    "es": "### Novedades\n- Grabación de vídeo de la pantalla, como la Herramienta Recortes de Windows: elige «Vídeo», un modo (rectángulo, ventana, pantalla completa) y dibuja el marco. El MP4 se guarda en Vídeos/Laurzya Capture. Mayús+Super+S detiene la grabación.\n- Requiere ffmpeg (se instala automáticamente) y una sesión X11 (Xorg).\n- Primera versión para Windows 11."
+    "en": "### Fixes\n- Video: the big square left on screen while recording is now a tiny “● 00:12 ■ –” bar you can drag with the mouse.\n- The “–” button hides the bar; Shift+Super+S then stops the recording.",
+    "es": "### Correcciones\n- Vídeo: el gran cuadro que quedaba en pantalla durante la grabación es ahora una mini-barra «● 00:12 ■ –» que se puede arrastrar con el ratón.\n- El botón «–» oculta la barra; Mayús+Super+S detiene entonces la grabación."
   }
 }
