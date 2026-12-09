@@ -1,14 +1,14 @@
 {
-  "version": "2.3.1",
-  "notes": "### Corrections\n- Vidéo : le grand carré qui restait à l'écran pendant l'enregistrement devient une mini-barre « ● 00:12 ■ – », déplaçable à la souris.\n- Le bouton « – » cache la barre ; Maj+Super+S arrête alors l'enregistrement.",
-  "notes_en": "### Fixes\n- Video: the big square left on screen while recording is now a tiny “● 00:12 ■ –” bar you can drag with the mouse.\n- The “–” button hides the bar; Shift+Super+S then stops the recording.",
-  "notes_es": "### Correcciones\n- Vídeo: el gran cuadro que quedaba en pantalla durante la grabación es ahora una mini-barra «● 00:12 ■ –» que se puede arrastrar con el ratón.\n- El botón «–» oculta la barra; Mayús+Super+S detiene entonces la grabación.",
+  "version": "2.4.0",
+  "notes": "### Nouveautés\n- Windows 11 et Mac : installateurs de la dernière version, avec mises à jour intégrées.\n- Les mises à jour viennent maintenant de l'adresse GitHub « Laurzya ».",
+  "notes_en": "### What's new\n- Windows 11 and Mac: installers for the latest version, with built-in updates.\n- Updates now come from the “Laurzya” GitHub address.",
+  "notes_es": "### Novedades\n- Windows 11 y Mac: instaladores de la última versión, con actualizaciones integradas.\n- Las actualizaciones vienen ahora de la dirección GitHub «Laurzya».",
   "deb": {
-    "file": "2.3.1/laurzya-capture_2.3.1_amd64.deb",
-    "sha256": "a4e7c6c3503641876b49acdc47d28024ce88db08c86a8272e3654f06ceca71ff"
+    "file": "2.4.0/laurzya-capture_2.4.0_amd64.deb",
+    "sha256": "b4fefab3e20940f2a6d32f2f10ad7c13934e9ef7db439d481b07edfc9b19ca79"
   },
   "notes_i18n": {
-    "en": "### Fixes\n- Video: the big square left on screen while recording is now a tiny “● 00:12 ■ –” bar you can drag with the mouse.\n- The “–” button hides the bar; Shift+Super+S then stops the recording.",
-    "es": "### Correcciones\n- Vídeo: el gran cuadro que quedaba en pantalla durante la grabación es ahora una mini-barra «● 00:12 ■ –» que se puede arrastrar con el ratón.\n- El botón «–» oculta la barra; Mayús+Super+S detiene entonces la grabación."
+    "en": "### What's new\n- Windows 11 and Mac: installers for the latest version, with built-in updates.\n- Updates now come from the “Laurzya” GitHub address.",
+    "es": "### Novedades\n- Windows 11 y Mac: instaladores de la última versión, con actualizaciones integradas.\n- Las actualizaciones vienen ahora de la dirección GitHub «Laurzya»."
   }
 }
